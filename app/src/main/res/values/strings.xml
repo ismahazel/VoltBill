@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VoltBill</string>
+    <string name="app_tagline">Monthly Electricity Bill Estimator</string>
+    <string name="usage_tip">Tip: Pick a month, enter 1–1000 kWh, slide to choose rebate (0%–5%), then tap Calculate &amp; Save.</string>
+    <string name="result_placeholder">Enter units and tap Calculate &amp; Save to see your bill.</string>
+
+    <string name="student_name">ISMAHANI BINTI AMIRUL</string>
+    <string name="student_id">2024298552</string>
+    <string name="course_info">Mobile Technology and Development (ICT 602)</string>
+    <string name="copyright_text">© 2026 Ismahani Binti Amirul. All rights reserved.</string>
+
+    <string name="github_url">https://github.com/ismahazel</string>
+
+    <string name="how_to_use_body">1. Select the billing month (January – December) from the dropdown.
+
+2. Enter electricity usage in kWh (minimum 1, maximum 1000 kWh).
+
+3. Slide the Rebate slider to pick a rebate between 0% and 5%.
+
+4. Tap Calculate &amp; Save to view Total Charges and Final Cost on the same screen and store it offline.
+
+5. Tap View Saved Bills (or the history icon at the top) to see saved months and final costs in a list.
+
+6. Tap any saved bill in the list to inspect full details, edit the record, or delete it.</string>
+
+    <string-array name="months_array">
+        <item>January</item>
+        <item>February</item>
+        <item>March</item>
+        <item>April</item>
+        <item>May</item>
+        <item>June</item>
+        <item>July</item>
+        <item>August</item>
+        <item>September</item>
+        <item>October</item>
+        <item>November</item>
+        <item>December</item>
+    </string-array>
+</resources>
