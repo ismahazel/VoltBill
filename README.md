@@ -16,5 +16,3 @@ VoltBill estimates monthly electricity bills in Malaysia using tiered kWh block 
   - 601 – 1000 kWh: 54.6 sen/kWh
 - **Local SQLite Database:** Saves all inputs and outputs offline.
 - **Saved Bills ListView:** Displays Month and Final Cost, with tap-to-open detail view for editing and deleting records.
-- **About Page:** Student profile, course info, copyright statement, clickable GitHub URL, and usage guide.
-- **Deep Rose Light Theme:** Custom colors, toolbar, and vector icons locked to Light Mode.
